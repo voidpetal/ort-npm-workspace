@@ -1,0 +1,24 @@
+{
+  "name": "@myorg/monorepo",
+  "version": "1.0.0",
+  "description": "Monorepo workspace with shared packages",
+  "workspaces": [
+    "@myorg/*"
+  ],
+  "engines": {
+    "node": ">=10.5.0",
+    "npm": ">=6.14.15"
+  },
+  "private": true,
+  "author": {
+    "name": "My Organization"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voidpetal/ort-npm-workspace.git"
+  },
+  "dependencies": {
+    "geojson-vt": "^3.2.1"
+  }
+}

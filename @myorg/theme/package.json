@@ -1,0 +1,28 @@
+{
+    "name": "@myorg/theme",
+    "version": "1.0.0",
+    "description": "Shared theme configuration package",
+    "main": "index.js",
+    "typings": "index",
+    "scripts": {
+        "generate-json-schema": "echo 'generate'"
+    },
+    "author": {
+        "name": "My Organization"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/voidpetal/ort-npm-workspace.git",
+        "directory": "@myorg/theme"
+    },
+    "dependencies": {
+        "csscolorparser": "^1.0.3"
+    },
+    "devDependencies": {
+        "typescript-json-schema": "^0.53.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
